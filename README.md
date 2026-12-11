@@ -2,12 +2,11 @@
 
 <div align="center">
 
-[![Lenguaje: Python 3.10+](https://img.shields.io/badge/Lenguaje-Python%203.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Framework: PyTorch 2.x](https://img.shields.io/badge/Framework-PyTorch%202.x-C23B20?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Visión: Ultralytics RT-DETR / YOLO](https://img.shields.io/badge/Visi%C3%B3n-Ultralytics%20RT--DETR%20%2F%20YOLO-5627C8?style=flat-square&logo=ultralytics&logoColor=white)](https://github.com/ultralytics/ultralytics)
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-lightgrey?logo=windows)](#)
+<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Lenguaje-Python%203.10%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Lenguaje: Python 3.10+" width="118"></a>
+<a href="https://pytorch.org/"><img src="https://img.shields.io/badge/Framework-PyTorch%202.x-C23B20?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="Framework: PyTorch 2.x" width="118"></a>
+<a href="https://github.com/ultralytics/ultralytics"><img src="https://img.shields.io/badge/Visi%C3%B3n-Ultralytics%20RT--DETR%20%2F%20YOLO-5627C8?style=flat-square&amp;logo=ultralytics&amp;logoColor=white" alt="Visión: Ultralytics RT-DETR / YOLO" width="161"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" width="60"></a>
+<a href="#"><img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-lightgrey?logo=windows" alt="Platform" width="111"></a>
 
 </div>
 
