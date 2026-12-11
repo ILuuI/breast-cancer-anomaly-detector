@@ -1,10 +1,15 @@
-# MamoIA — Sistema Multimodal de Inteligencia Artificial para el Apoyo Diagnóstico de Cáncer de Mama
+<h1 align="center">MamoIA — Sistema Multimodal de Inteligencia Artificial para el Apoyo Diagnóstico de Cáncer de Mama</h1>
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.x-red?logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Ultralytics](https://img.shields.io/badge/Ultralytics-RT--DETR%20%2F%20YOLO-purple)](https://github.com/ultralytics/ultralytics)
+<div align="center">
+
+[![Lenguaje: Python 3.10+](https://img.shields.io/badge/Lenguaje-Python%203.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Framework: PyTorch 2.x](https://img.shields.io/badge/Framework-PyTorch%202.x-C23B20?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Visión: Ultralytics RT-DETR / YOLO](https://img.shields.io/badge/Visi%C3%B3n-Ultralytics%20RT--DETR%20%2F%20YOLO-5627C8?style=flat-square&logo=ultralytics&logoColor=white)](https://github.com/ultralytics/ultralytics)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-lightgrey?logo=windows)](#)
+
+</div>
 
 Sistema de apoyo al diagnóstico de cáncer de mama mediante visión artificial, desarrollado como proyecto de investigación en la **Universidad de Sucre** en colaboración con el **Hospital Universitario de Sincelejo**. La aplicación de escritorio detecta macro y micro calcificaciones en mamografías digitales (DICOM) utilizando un pipeline de inferencia dual y genera reportes clínicos automáticos apoyados en un modelo de lenguaje local.
 
